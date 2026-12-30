@@ -248,7 +248,7 @@ Logs und Start/Stopp gelten hier die Compose-Befehle ohne
 `start`, `stop`, `restart`, `status` und `logs` zur Verfügung; `start` und `restart`
 bauen das Image bei Bedarf neu.
 
-Alternativ ohne Docker mit Python **3.9 oder neuer** starten; das Docker-Image
+Alternativ ohne Docker mit Python **3.11 oder neuer** starten; das Docker-Image
 verwendet Python 3.12:
 
 ```sh

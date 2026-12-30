@@ -11,7 +11,7 @@ wenn der Release-Workflow erfolgreich abgeschlossen wurde.
    eingeschränkt ist, müssen die verwendeten Actions von `actions/*` und
    `docker/*` erlaubt sein.
 3. Den Workflow **CI** öffnen und auf einen erfolgreichen Lauf warten. Er prüft
-   Python 3.9 und 3.12, baut ein Image und startet Webserver und Worker mit einem
+   Python 3.11 und 3.12, baut ein Image und startet Webserver und Worker mit einem
    getrennten Testvolume.
 4. Unter **Releases → Draft a new release** das erste Release anlegen, siehe unten.
 5. Nach dem ersten erfolgreichen Upload das Paket **vorum** im GitHub-Profil unter
