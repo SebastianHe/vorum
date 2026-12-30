@@ -19,7 +19,7 @@ Sicherheitslücken bitte über den vertraulichen Meldeweg in
 ## Entwicklungsumgebung
 
 Erstelle einen Fork, klone ihn und lege einen Branch für deine Änderung an.
-Im Projektverzeichnis mit Python 3.9 oder neuer:
+Im Projektverzeichnis mit Python 3.11 oder neuer:
 
 ```sh
 python3 -m venv .venv
@@ -91,7 +91,7 @@ Er verwendet ebenfalls eine temporäre Datenbank und einen Test-Mailausgang.
 Screenshots werden unter `/tmp/vorum-preview/` abgelegt; bitte vor einer
 Weitergabe trotzdem auf unbeabsichtigte Inhalte prüfen.
 
-Der CI-Workflow prüft Python 3.9 und 3.12 sowie einen Docker-Start mit Webserver
+Der CI-Workflow prüft Python 3.11 und 3.12 sowie einen Docker-Start mit Webserver
 und Worker. Den Container-Test kannst du bei laufendem Docker lokal ausführen:
 
 ```sh
